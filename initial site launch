@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ANB Jewels | Fine Diamond Jewellery</title>
+<meta name="description" content="ANB Jewels - Aesthetic Antique Bling. Fine IGI Certified Diamond Jewellery. Rings, Earrings, Pendants & Bracelets. Custom orders in 15 days."/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{--gold:#C9748A;--gold-light:#F2C4CE;--gold-dark:#8B3A52;--cream:#FDF5F7;--deep:#2D0A14;--warm-gray:#7A4D57;--rose:#E8A0B0;--rose-mid:#D4607A;}
+body{font-family:'Raleway',sans-serif;background:var(--cream);color:var(--deep);overflow-x:hidden;}
+
+/* FLOATING WHATSAPP */
+.float-whatsapp{position:fixed;bottom:28px;right:28px;z-index:9999;display:flex;flex-direction:column;align-items:flex-end;gap:10px;}
+.float-whatsapp-btn{width:58px;height:58px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.5);cursor:pointer;text-decoration:none;transition:transform 0.3s,box-shadow 0.3s;animation:pulse-wa 2.5s infinite;}
+.float-whatsapp-btn:hover{transform:scale(1.1);box-shadow:0 6px 28px rgba(37,211,102,0.7);}
+.float-whatsapp-btn svg{width:32px;height:32px;fill:#fff;}
+.float-wa-tooltip{background:var(--deep);color:var(--rose);font-family:'Cinzel',serif;font-size:11px;letter-spacing:1px;padding:6px 14px;border-radius:20px;border:1px solid var(--gold-dark);white-space:nowrap;opacity:0;transform:translateX(10px);transition:opacity 0.3s,transform 0.3s;pointer-events:none;}
+.float-whatsapp:hover .float-wa-tooltip{opacity:1;transform:translateX(0);}
+@keyframes pulse-wa{0%{box-shadow:0 4px 20px rgba(37,211,102,0.5);}50%{box-shadow:0 4px 30px rgba(37,211,102,0.8),0 0 0 8px rgba(37,211,102,0.15);}100%{box-shadow:0 4px 20px rgba(37,211,102,0.5);}}
+
+/* NAV */
+nav{background:var(--deep);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;border-bottom:1px solid var(--gold-dark);}
+.nav-logo{display:flex;align-items:center;gap:10px;}
+.nav-logo img{width:44px;height:44px;object-fit:cover;border-radius:50%;border:1px solid var(--gold-dark);}
+.nav-brand{font-family:'Cinzel',serif;font-size:1rem;color:var(--rose);letter-spacing:0.15em;}
+.nav-links{display:flex;gap:1.5rem;list-style:none;flex-wrap:wrap;align-items:center;}
+.nav-links a{color:var(--gold-light);font-size:11px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:1.1rem 0;display:block;transition:color 0.3s;}
+.nav-links a:hover{color:var(--rose);}
+.nav-insta{display:flex;align-items:center;gap:6px;color:var(--gold-light);font-size:11px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:0.5rem 0.8rem;border:1px solid var(--gold-dark);border-radius:20px;transition:all 0.3s;}
+.nav-insta:hover{border-color:var(--rose);color:var(--rose);background:rgba(232,160,176,0.08);}
+.nav-insta svg{width:14px;height:14px;fill:currentColor;}
+
+/* HEADER */
+header{background:var(--deep);text-align:center;padding:3rem 2rem 2rem;position:relative;overflow:hidden;}
+header::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,#5C1A2A 0%,var(--deep) 70%);opacity:0.8;}
+.header-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;}
+.ornament-line{display:flex;align-items:center;justify-content:center;gap:1rem;margin-bottom:0.6rem;width:100%;}
+.ornament-line::before{content:'';flex:1;max-width:100px;height:1px;background:linear-gradient(90deg,transparent,var(--rose));}
+.ornament-line::after{content:'';flex:1;max-width:100px;height:1px;background:linear-gradient(90deg,var(--rose),transparent);}
+.header-logo-img{width:200px;height:200px;object-fit:cover;border-radius:50%;margin-bottom:1rem;border:2px solid var(--gold-dark);box-shadow:0 0 40px rgba(201,116,138,0.3);}
+.header-sub{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--warm-gray);margin-top:0.4rem;}
+.tagline{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(0.88rem,2vw,1.1rem);color:var(--gold-light);line-height:1.6;max-width:560px;margin:1rem auto 0;}
+
+/* BRAND DESCRIPTION */
+.brand-desc-strip{background:linear-gradient(135deg,#4A1020 0%,#3A0D18 50%,#4A1020 100%);border-top:1px solid var(--gold-dark);border-bottom:1px solid var(--gold-dark);padding:2.5rem 2rem;}
+.brand-desc-inner{max-width:860px;margin:0 auto;display:grid;grid-template-columns:1fr auto 1fr;gap:2rem;align-items:center;}
+.brand-desc-left{text-align:right;}
+.brand-desc-right{text-align:left;}
+.brand-desc-divider{display:flex;flex-direction:column;align-items:center;gap:8px;}
+.brand-desc-divider span{width:1px;height:30px;background:linear-gradient(180deg,transparent,var(--rose),transparent);}
+.brand-desc-divider img{width:48px;height:48px;object-fit:cover;border-radius:50%;border:1px solid var(--gold-dark);}
+.brand-name-full{font-family:'Cinzel',serif;font-size:11px;color:var(--rose);letter-spacing:3px;text-transform:uppercase;margin-bottom:0.5rem;}
+.brand-meaning{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.05rem;color:var(--gold-light);line-height:1.7;}
+.brand-meaning strong{font-style:normal;color:var(--rose);font-weight:600;}
+.brand-promise{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--gold-light);line-height:1.7;}
+.brand-promise em{font-style:italic;color:var(--rose);}
+@media(max-width:600px){.brand-desc-inner{grid-template-columns:1fr;text-align:center!important;}.brand-desc-left,.brand-desc-right{text-align:center!important;}.brand-desc-divider{flex-direction:row;}.brand-desc-divider span{width:30px;height:1px;}}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#4A1020 0%,#2D0A14 50%,#4A1020 100%);padding:3rem 2rem;text-align:center;border-bottom:1px solid var(--gold-dark);}
+.hero-badge{display:inline-block;border:1px solid var(--rose);padding:0.35rem 1.5rem;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--rose);margin-bottom:1.2rem;}
+.hero h2{font-family:'Cinzel',serif;font-size:clamp(1.3rem,4vw,2.2rem);color:#ffd6e0;font-weight:400;letter-spacing:0.08em;}
+.hero-divider{display:flex;align-items:center;justify-content:center;gap:1rem;margin:1.2rem 0;}
+.hero-divider span{width:60px;height:1px;background:var(--rose);}
+.hero p{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold-light);font-size:1.1rem;max-width:500px;margin:0 auto;}
+
+/* SECTIONS */
+.section{padding:4.5rem 2rem;}
+.section:nth-child(even){background:#fff5f7;}
+.section-header{text-align:center;margin-bottom:3rem;}
+.section-eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--rose-mid);margin-bottom:0.7rem;}
+.section-title{font-family:'Cinzel',serif;font-size:clamp(1.4rem,3vw,2rem);color:var(--deep);font-weight:600;letter-spacing:0.05em;}
+.section-rule{display:flex;align-items:center;justify-content:center;gap:0.75rem;margin:0.8rem 0;}
+.section-rule::before,.section-rule::after{content:'';width:50px;height:1px;background:var(--rose-mid);}
+.section-desc{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--warm-gray);font-size:1rem;margin-top:0.6rem;}
+
+/* PRODUCTS */
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;max-width:1200px;margin:0 auto;}
+.product-card{background:var(--cream);border:1px solid #F2C4CE;border-radius:2px;overflow:hidden;transition:transform 0.3s,box-shadow 0.3s;cursor:pointer;}
+.product-card:hover{transform:translateY(-6px);box-shadow:0 12px 40px rgba(201,116,138,0.25);}
+.card-image{height:240px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+.card-image img{width:100%;height:100%;object-fit:cover;object-position:center;}
+.card-badge{position:absolute;top:12px;right:12px;font-size:9px;letter-spacing:2px;padding:4px 10px;text-transform:uppercase;z-index:2;}
+.card-badge.certified{background:var(--gold-dark);color:#ffd6e0;}
+.card-body{padding:1rem;}
+.card-name{font-family:'Cinzel',serif;font-size:0.88rem;color:var(--deep);letter-spacing:0.05em;margin-bottom:0.25rem;}
+.card-material{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--warm-gray);font-size:0.83rem;}
+.card-footer{display:flex;align-items:center;justify-content:space-between;padding:0.7rem 1rem;border-top:1px solid #F2C4CE;}
+.card-price{font-family:'Cinzel',serif;font-size:0.92rem;color:var(--gold-dark);font-weight:600;}
+.card-btn{background:var(--deep);color:var(--rose);font-size:9px;letter-spacing:2px;padding:6px 12px;border:none;cursor:pointer;text-transform:uppercase;font-family:'Raleway',sans-serif;transition:background 0.3s;}
+.card-btn:hover{background:var(--gold-dark);color:#ffd6e0;}
+.product-card.featured{border:1.5px solid var(--rose);box-shadow:0 4px 24px rgba(201,116,138,0.15);}
+.featured-strip{background:linear-gradient(90deg,var(--gold-dark),var(--rose-mid),var(--gold-dark));color:#fff;font-family:'Cinzel',serif;font-size:9px;letter-spacing:2px;text-align:center;padding:5px;text-transform:uppercase;}
+.igi-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(212,96,122,0.1);border:1px solid var(--gold-dark);padding:3px 8px;border-radius:2px;margin-top:5px;}
+.igi-badge span{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold-dark);font-family:'Raleway',sans-serif;}
+
+/* CONTACT */
+.contact-section{background:var(--deep);padding:5rem 2rem;}
+.contact-section .section-title{color:var(--rose);}
+.contact-section .section-desc{color:var(--gold-light);}
+.contact-section .section-rule::before,.contact-section .section-rule::after{background:var(--gold-dark);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;max-width:960px;margin:0 auto;}
+@media(max-width:640px){.contact-grid{grid-template-columns:1fr;gap:2rem;}}
+.contact-info-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--rose);margin-bottom:1.5rem;display:block;}
+.contact-item{display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.6rem;}
+.contact-icon{width:42px;height:42px;border:1px solid var(--gold-dark);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.contact-icon svg{width:18px;height:18px;stroke:var(--rose);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.contact-item-title{font-family:'Cinzel',serif;font-size:0.78rem;color:var(--rose);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.25rem;}
+.contact-item-val{font-family:'Cormorant Garamond',serif;color:var(--gold-light);font-size:1rem;line-height:1.6;}
+.contact-item-val a{color:var(--gold-light);text-decoration:none;}
+.contact-item-val a:hover{color:var(--rose);}
+.form-label-top{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--rose);margin-bottom:1.5rem;display:block;}
+.form-group{margin-bottom:1.1rem;}
+.form-group label{display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-dark);margin-bottom:0.4rem;}
+.form-group input,.form-group textarea,.form-group select{width:100%;background:rgba(255,214,224,0.06);border:1px solid #5C1A2A;border-bottom:1px solid var(--rose-mid);color:var(--gold-light);font-family:'Raleway',sans-serif;font-size:13px;padding:10px 12px;outline:none;transition:border-color 0.3s;border-radius:0;}
+.form-group input::placeholder,.form-group textarea::placeholder{color:#7A3A4A;}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--rose);}
+.form-group textarea{resize:vertical;min-height:100px;}
+.form-group select option{background:var(--deep);color:var(--gold-light);}
+.submit-btn{width:100%;background:transparent;border:1px solid var(--rose);color:var(--rose);font-family:'Cinzel',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;padding:13px;cursor:pointer;transition:background 0.3s,color 0.3s;margin-top:0.5rem;}
+.submit-btn:hover{background:var(--rose-mid);color:#fff;}
+.whatsapp-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:#25D366;border:none;color:#fff;font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px;cursor:pointer;margin-top:0.75rem;text-decoration:none;font-weight:500;transition:opacity 0.3s;}
+.whatsapp-btn:hover{opacity:0.88;}
+.whatsapp-btn svg{width:18px;height:18px;fill:#fff;}
+.insta-cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);border:none;color:#fff;font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px;cursor:pointer;margin-top:0.75rem;text-decoration:none;font-weight:500;transition:opacity 0.3s;}
+.insta-cta:hover{opacity:0.88;}
+.insta-cta svg{width:18px;height:18px;fill:#fff;}
+.success-msg{display:none;background:rgba(201,116,138,0.12);border:1px solid var(--gold-dark);color:var(--gold-light);font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;text-align:center;padding:1rem;margin-top:0.75rem;}
+
+/* FOOTER */
+footer{background:#1A0509;text-align:center;padding:2.5rem 2rem;border-top:1px solid var(--gold-dark);}
+.footer-logo-img{width:80px;height:80px;object-fit:cover;border-radius:50%;border:1px solid var(--gold-dark);margin:0 auto 0.8rem;display:block;}
+.footer-brand{font-family:'Cinzel',serif;font-size:1.2rem;color:var(--rose);letter-spacing:0.2em;margin-bottom:0.2rem;}
+.footer-sub{font-family:'Cinzel',serif;font-size:8px;color:var(--gold);letter-spacing:5px;margin-bottom:0.8rem;}
+.footer-tagline{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold-light);font-size:0.9rem;margin-bottom:1.2rem;}
+.footer-social{display:flex;justify-content:center;gap:1rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.footer-social a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--gold-dark);padding:8px 16px;color:var(--gold-light);font-size:11px;letter-spacing:1px;text-decoration:none;text-transform:uppercase;transition:all 0.3s;border-radius:20px;}
+.footer-social a:hover{border-color:var(--rose);color:var(--rose);}
+.footer-social svg{width:14px;height:14px;fill:currentColor;}
+.footer-social .insta-link{background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);border:none;color:#fff;}
+.footer-social .insta-link:hover{opacity:0.85;}
+.footer-links{display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;}
+.footer-links a{color:var(--warm-gray);font-size:10px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;transition:color 0.3s;}
+.footer-links a:hover{color:var(--rose);}
+.footer-copy{margin-top:1.5rem;color:#5C1A2A;font-size:11px;letter-spacing:1px;}
+</style>
+</head>
+<body>
+
+<!-- FLOATING WHATSAPP -->
+<div class="float-whatsapp">
+  <div class="float-wa-tooltip">Chat with us on WhatsApp</div>
+  <a class="float-whatsapp-btn" href="https://wa.me/917977150415?text=Hello%20ANB%20Jewels!%20I%20am%20interested%20in%20your%20collection." target="_blank">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <img src="anb_logo.png" alt="ANB Jewels Logo"/>
+    <span class="nav-brand">ANB JEWELS</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#rings">Rings</a></li>
+    <li><a href="#earrings">Earrings</a></li>
+    <li><a href="#pendants">Pendants</a></li>
+    <li><a href="#bracelets">Bracelets</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a class="nav-insta" href="https://www.instagram.com/abjewels2025?igsh=Zmh5OG1rcXhzaXpk" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>@abjewels2025</a></li>
+  </ul>
+</nav>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="ornament-line"><span style="color:var(--rose);font-size:13px;">❖</span></div>
+    <img class="header-logo-img" src="anb_logo.png" alt="ANB Jewels Logo"/>
+    <p class="header-sub">Est. 2026 · Fine Diamond Jewellery</p>
+    <p class="tagline">"Jewellery is a luxury everyone desires but can't afford — but we are here to fulfil your dream."</p>
+    <div class="ornament-line" style="margin-top:1.1rem;"><span style="color:var(--rose);font-size:13px;">❖</span></div>
+  </div>
+</header>
+
+<!-- BRAND DESCRIPTION -->
+<div class="brand-desc-strip">
+  <div class="brand-desc-inner">
+    <div class="brand-desc-left">
+      <p class="brand-name-full">❖ Aesthetic · Antique · Bling</p>
+      <p class="brand-meaning"><strong>ANB</strong> is a synonym of <strong>Aesthetic aNtique Bling</strong> — a place where you can find some of the most stylish and affordable jewellery, crafted to make every dream sparkle.</p>
+    </div>
+    <div class="brand-desc-divider">
+      <span></span>
+      <img src="anb_logo.png" alt="ANB Logo"/>
+      <span></span>
+    </div>
+    <div class="brand-desc-right">
+      <p class="brand-name-full">❖ Your Design · Your Dream</p>
+      <p class="brand-promise">Apart from our collections, <em>designs of your choice</em> are also possible at the same price. Just share your design with us — and within <em>15 days</em>, it will be ready for you.</p>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge">New Collection 2026</div>
+  <h2>Where Dreams Meet Rose Gold</h2>
+  <div class="hero-divider"><span></span><span style="color:var(--rose);font-size:18px;">❖</span><span></span></div>
+  <p>Every piece tells a story. Every gem holds a promise.</p>
+</div>
+
+<!-- RINGS -->
+<section class="section" id="rings">
+  <div class="section-header"><p class="section-eyebrow">❖ Collection 01</p><h2 class="section-title">Rings</h2><div class="section-rule"></div><p class="section-desc">Symbols of love, power & eternal elegance</p></div>
+  <div class="product-grid">
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#f7e8ec;"><img src="ring_cushion.webp" alt="Cushion Solitaire Ring"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Cushion Solitaire Ring</p><p class="card-material">9K Rose Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹30,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Cushion Solitaire Ring ₹30,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#f7e8ec;"><img src="ring_pear.webp" alt="Pear Solitaire Ring"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Pear Solitaire Ring</p><p class="card-material">9K Rose Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹40,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Pear Solitaire Ring ₹40,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#f7e8ec;"><img src="ring_heart.webp" alt="Heart Solitaire Ring"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Heart Solitaire Ring</p><p class="card-material">9K Yellow Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹35,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Heart Solitaire Ring ₹35,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#f7e8ec;"><img src="ring_oval.webp" alt="Oval Solitaire Ring"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Oval Solitaire Ring</p><p class="card-material">9K Rose Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹40,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Oval Solitaire Ring ₹40,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#f7e8ec;"><img src="ring_marquise.webp" alt="Marquise Solitaire Ring"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Marquise Solitaire Ring</p><p class="card-material">9K Rose Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹35,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Marquise Solitaire Ring ₹35,000')">Enquire</button></div></div>
+  </div>
+</section>
+
+<!-- EARRINGS -->
+<section class="section" id="earrings">
+  <div class="section-header"><p class="section-eyebrow">❖ Collection 02</p><h2 class="section-title">Earrings</h2><div class="section-rule"></div><p class="section-desc">Frame your face with timeless grace</p></div>
+  <div class="product-grid">
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="earring_floral.webp" alt="Diamond Floral Stud"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Diamond Floral Stud Earrings</p><p class="card-material">9K Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹40,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Diamond Floral Stud Earrings ₹40,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="earring_grid.webp" alt="Diamond Grid Stud"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Diamond Grid Stud Earrings</p><p class="card-material">9K Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹35,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Diamond Grid Stud Earrings ₹35,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="earring_drop.webp" alt="Diamond Drop"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Diamond Drop Earrings</p><p class="card-material">9K Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹35,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Diamond Drop Earrings ₹35,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="earring_princess.webp" alt="Princess Cut Halo"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Princess Cut Halo Earrings</p><p class="card-material">9K Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹40,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Princess Cut Halo Earrings ₹40,000')">Enquire</button></div></div>
+  </div>
+</section>
+
+<!-- PENDANTS -->
+<section class="section" id="pendants">
+  <div class="section-header"><p class="section-eyebrow">❖ Collection 03</p><h2 class="section-title">Pendants</h2><div class="section-rule"></div><p class="section-desc">Wear your heart close, always</p></div>
+  <div class="product-grid">
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="pendant_oval.webp" alt="Oval Morganite"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Oval Morganite Pendant</p><p class="card-material">9K Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹25,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Oval Morganite Pendant ₹25,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="pendant_leaf.webp" alt="Rose Gold Leaf"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Rose Gold Leaf Pendant</p><p class="card-material">9K Rose Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹18,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Rose Gold Leaf Pendant ₹18,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="pendant_floral.webp" alt="Gold Floral"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Gold Floral Diamond Pendant</p><p class="card-material">9K Yellow Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹12,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Gold Floral Diamond Pendant ₹12,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="pendant_teardrop.webp" alt="Double Teardrop"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Double Teardrop Pendant</p><p class="card-material">9K Yellow Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹20,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Double Teardrop Pendant ₹20,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="pendant_wave.webp" alt="Diamond Wave"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Diamond Wave Pendant</p><p class="card-material">9K Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹18,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Diamond Wave Pendant ₹18,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fdf5f7;"><img src="pendant_flame.webp" alt="Flame Diamond"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Flame Diamond Pendant</p><p class="card-material">9K Yellow Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹12,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Flame Diamond Pendant ₹12,000')">Enquire</button></div></div>
+  </div>
+</section>
+
+<!-- BRACELETS -->
+<section class="section" id="bracelets">
+  <div class="section-header"><p class="section-eyebrow">❖ Collection 04</p><h2 class="section-title">Bracelets</h2><div class="section-rule"></div><p class="section-desc">Adorn your wrist with stories of rose gold</p></div>
+  <div class="product-grid">
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="bracelet_tennis.webp" alt="Diamond Tennis"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Diamond Tennis Bracelet</p><p class="card-material">9K Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹30,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Diamond Tennis Bracelet ₹30,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="bracelet_floral.jpg" alt="Floral Cuff"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Floral Rose Gold Cuff</p><p class="card-material">9K Rose Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹30,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Floral Rose Gold Cuff ₹30,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="bracelet_spiral.webp" alt="Spiral Bangle"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Rose Gold Spiral Bangle</p><p class="card-material">9K Rose Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹18,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Rose Gold Spiral Bangle ₹18,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#f5f0eb;"><img src="bracelet_leaf.webp" alt="Leaf Bracelet"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Diamond Leaf Adjustable Bracelet</p><p class="card-material">9K Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹40,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Diamond Leaf Adjustable Bracelet ₹40,000')">Enquire</button></div></div>
+    <div class="product-card featured"><div class="featured-strip">❖ Signature Collection ❖</div><div class="card-image" style="background:#fff0f3;"><img src="bracelet_vine.webp" alt="Vine Bracelet"/><div class="card-badge certified">IGI Certified</div></div><div class="card-body"><p class="card-name">Rose Gold Vine Bracelet</p><p class="card-material">9K Rose Gold · IGI Certified Diamond</p><div class="igi-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#8B3A52" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>IGI Certified · Conflict Free</span></div></div><div class="card-footer"><span class="card-price">₹30,000</span><button class="card-btn" onclick="window.open('https://wa.me/917977150415?text=Hi! I am interested in Rose Gold Vine Bracelet ₹30,000')">Enquire</button></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="section-header">
+    <p class="section-eyebrow">❖ Reach Us</p>
+    <h2 class="section-title">Contact ANB Jewels</h2>
+    <div class="section-rule"></div>
+    <p class="section-desc">We'd love to help you find your perfect piece</p>
+  </div>
+  <div class="contact-grid">
+    <div>
+      <span class="contact-info-label">Our Details</span>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.81a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div><p class="contact-item-title">Call Us</p><p class="contact-item-val"><a href="tel:+919869935876">+91 98699 35876</a></p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div><p class="contact-item-title">Email Us</p><p class="contact-item-val"><a href="mailto:anbjewels@gmail.com">anbjewels@gmail.com</a></p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--rose)" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="var(--rose)" stroke="none"/></svg></div>
+        <div><p class="contact-item-title">Instagram</p><p class="contact-item-val"><a href="https://www.instagram.com/abjewels2025?igsh=Zmh5OG1rcXhzaXpk" target="_blank">@abjewels2025</a></p></div>
+      </div>
+    </div>
+    <div>
+      <span class="form-label-top">Send an Enquiry</span>
+      <div class="form-group"><label>Your Name</label><input type="text" id="fname" placeholder="e.g. Priya Sharma"/></div>
+      <div class="form-group"><label>Phone Number</label><input type="tel" id="fphone" placeholder="+91 XXXXX XXXXX"/></div>
+      <div class="form-group"><label>Email Address</label><input type="email" id="femail" placeholder="you@example.com"/></div>
+      <div class="form-group"><label>Interested In</label><select id="fcat"><option value="">— Select a Collection —</option><option>Rings</option><option>Earrings</option><option>Pendants</option><option>Bracelets</option><option>Custom Order</option><option>General Enquiry</option></select></div>
+      <div class="form-group"><label>Your Message</label><textarea id="fmsg" placeholder="Tell us about the piece you're looking for, budget, occasion..."></textarea></div>
+      <button class="submit-btn" onclick="submitForm()">Send Enquiry ❖</button>
+      <a class="whatsapp-btn" href="https://wa.me/917977150415?text=Hello%20ANB%20Jewels!%20I%20am%20interested%20in%20your%20collection." target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <a class="insta-cta" href="https://www.instagram.com/abjewels2025?igsh=Zmh5OG1rcXhzaXpk" target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        Follow us on Instagram
+      </a>
+      <div class="success-msg" id="successMsg">❖ Thank you! We'll get back to you within 24 hours.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <img class="footer-logo-img" src="anb_logo.png" alt="ANB Jewels Logo"/>
+  <div class="footer-brand">ANB JEWELS</div>
+  <div class="footer-sub">Est. 2026 · Fine Diamond Jewellery</div>
+  <p class="footer-tagline">"Jewellery is a luxury everyone desires — we make it yours."</p>
+  <div class="footer-social">
+    <a href="https://wa.me/917977150415" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+      WhatsApp
+    </a>
+    <a class="insta-link" href="https://www.instagram.com/abjewels2025?igsh=Zmh5OG1rcXhzaXpk" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      @abjewels2025
+    </a>
+  </div>
+  <div class="footer-links">
+    <a href="#">About Us</a><a href="#">Collections</a><a href="#">Custom Orders</a><a href="#contact">Contact</a><a href="#">Privacy Policy</a>
+  </div>
+  <p class="footer-copy">© 2026 ANB Jewels. All rights reserved. Crafted with love for every dream.</p>
+</footer>
+
+<script>
+function submitForm(){
+  var n=document.getElementById('fname').value.trim();
+  var p=document.getElementById('fphone').value.trim();
+  var cat=document.getElementById('fcat').value;
+  var msg=document.getElementById('fmsg').value.trim();
+  if(!n||!p){alert('Please fill in your name and phone number.');return;}
+  var waMsg='Hello ANB Jewels!%0AName: '+encodeURIComponent(n)+'%0APhone: '+encodeURIComponent(p)+'%0AInterested in: '+encodeURIComponent(cat)+'%0AMessage: '+encodeURIComponent(msg);
+  window.open('https://wa.me/917977150415?text='+waMsg,'_blank');
+  document.getElementById('successMsg').style.display='block';
+  document.getElementById('fname').value='';
+  document.getElementById('fphone').value='';
+  document.getElementById('femail').value='';
+  document.getElementById('fmsg').value='';
+  document.getElementById('fcat').selectedIndex=0;
+}
+</script>
+</body>
+</html>
